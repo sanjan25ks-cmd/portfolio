@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sanjana K S | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Sanjana<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <p class="subtitle">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Sanjana K S</span></h1>
+
+            <h2>MERN Stack Developer</h2>
+
+            <p>
+                I'm an AI & DS student passionate about creating
+                beautiful websites and innovative web applications.
+                I love learning new technologies and building projects.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+            <a href="https://github.com/sanjan25ks-design"
+               target="_blank" class="github-link">
+                Visit My GitHub →
+            </a>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <p class="section-subtitle">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <p>
+            I'm Sanjana K S, an Artificial Intelligence and Data Science
+            student interested in web development and software development.
+            I enjoy creating user-friendly applications using modern
+            technologies and improving my programming skills.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <p class="section-subtitle">WHAT I KNOW</p>
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React.js</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">Express.js</div>
+            <div class="skill-card">MongoDB</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <p class="section-subtitle">MY RECENT WORK</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mern">MERN Stack</button>
+            <button class="filter-btn" data-filter="web">Web Development</button>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card" data-category="mern">
+                <h3>Task Manager</h3>
+                <p>A web application to manage and organize daily tasks.</p>
+                <a href="https://milestoneprojects3.onrender.com/"
+                   target="_blank">Live Demo →</a>
+            </div>
+
+            <div class="project-card" data-category="web">
+                <h3>Expense Tracker</h3>
+                <p>An application to track and manage personal expenses.</p>
+                <a href="https://milestoneprojects-a8ce.netlify.app/"
+                   target="_blank">Live Demo →</a>
+            </div>
+
+            <div class="project-card" data-category="web">
+                <h3>E-Commerce Website</h3>
+                <p>A simple online shopping website.</p>
+                <a href="https://milestoneprojects2.netlify.app/"
+                   target="_blank">Live Demo →</a>
+            </div>
+
+            <div class="project-card" data-category="mern">
+                <h3>Smart Study Planner</h3>
+                <p>A study management application with progress tracking.</p>
+                <a href="https://capstone-project-uvd9.netlify.app/"
+                   target="_blank">Live Demo →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <p class="section-subtitle">MY ACADEMIC JOURNEY</p>
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-card">
+            <h3>Bachelor's Degree – AI & Data Science</h3>
+            <p>Currently Pursuing</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <p class="section-subtitle">LET'S CONNECT</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn primary-btn">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sanjana K S | All Rights Reserved.</p>
+        <a href="https://github.com/sanjan25ks-design"
+           target="_blank">GitHub</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
